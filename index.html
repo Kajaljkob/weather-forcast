@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SkyCast</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <div class="top-section">
+    <div>
+      <h2 id="location">Search City</h2>
+      <p id="date"></p>
+    </div>
+
+    <div class="search">
+      <input type="text" id="cityInput" placeholder="Enter city...">
+      <button id="searchBtn">Search</button>
+    </div>
+  </div>
+
+  <div class="main-weather">
+    <div class="temp-box">
+      <h1 id="temperature">--°C</h1>
+      <p id="description">Weather Condition</p>
+    </div>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <h4>Wind</h4>
+      <p id="wind">-- km/h</p>
+    </div>
+
+    <div class="card">
+      <h4>Humidity</h4>
+      <p id="humidity">--%</p>
+    </div>
+
+    <div class="card">
+      <h4>Pressure</h4>
+      <p id="pressure">-- mb</p>
+    </div>
+
+    <div class="card">
+      <h4>Weather Code</h4>
+      <p id="code">--</p>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

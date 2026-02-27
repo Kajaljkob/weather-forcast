@@ -1,0 +1,177 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #f1f5f9;
+  padding: 20px;
+}
+
+.app {
+  width: 900px;
+  max-width: 100%;
+  padding: 50px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(25px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+}
+
+/* Top Section */
+
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#location {
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  opacity: 0.9;
+}
+
+.search {
+  display: flex;
+  gap: 12px;
+}
+
+.search input {
+  padding: 14px 18px;
+  border-radius: 14px;
+  border: none;
+  outline: none;
+  width: 220px;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  font-size: 14px;
+}
+
+.search input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.search button {
+  padding: 14px 22px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  background: #6366f1;
+  color: white;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.search button:hover {
+  background: #4f46e5;
+  transform: translateY(-2px);
+}
+
+/* Temperature Section */
+
+.main-weather {
+  margin-top: 70px;
+  text-align: center;
+}
+
+.temp-box h1 {
+  font-size: 96px;
+  font-weight: 600;
+  letter-spacing: -2px;
+}
+
+.temp-box p {
+  font-size: 18px;
+  margin-top: 10px;
+  opacity: 0.7;
+}
+
+/* Cards */
+
+.cards {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.card {
+  padding: 28px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  text-align: left;
+  transition: 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateY(-6px);
+}
+
+.card h4 {
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 0.6;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.card p {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+  .app {
+    padding: 35px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .temp-box h1 {
+    font-size: 70px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .top-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+  }
+
+  .search {
+    width: 100%;
+  }
+
+  .search input {
+    width: 100%;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .temp-box h1 {
+    font-size: 56px;
+  }
+
+}
